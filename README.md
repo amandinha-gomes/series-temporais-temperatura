@@ -47,7 +47,7 @@ Python · pandas · statsmodels · Matplotlib · Google Colab
 ```
 ├── Projeto_Fazendas_Completo.ipynb            # desafio final: as três fazendas
 ├── Diferenciacoes_Series_Temporais.ipynb      # atividade preparatória (Fazenda 3)
-├── dados/
+├── dataset/
 │   ├── Temperatura_mensal_F1.csv
 │   ├── Temperatura_mensal_F2.csv
 │   └── Temperatura_mensal_F3.csv
