@@ -53,8 +53,3 @@ Python · pandas · statsmodels · Matplotlib · Google Colab
 │   └── Temperatura_mensal_F3.csv
 └── README.md
 ```
-
-## Equipe
-
-Amanda Ferreira Gomes, Antônio Carlos e Isabelli Luz · UniSENAI.# series-temporais-temperatura
-Comparação de modelos AR, ARMA e SARIMA para prever a temperatura média mensal de três fazendas.
